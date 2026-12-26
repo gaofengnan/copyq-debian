@@ -1,7 +1,7 @@
 Source: copyq
 Section: utils
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Build-Depends:
  cmake,
  debhelper-compat (= 13),
@@ -65,7 +65,7 @@ Description: Advanced clipboard manager with editing and scripting features
  Plasma, Sway, Hyprland and other wlroots compositors). On GNOME it uses the
  bundled GNOME Shell extension, which has to be enabled once.
  .
- Built from upstream's release by deb.griffo.io; updates come through apt.
+ Built from upstream's release by deb.gaofn.xyz; updates come through apt.
 
 Package: copyq-plugins
 Architecture: amd64 arm64

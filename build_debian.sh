@@ -67,9 +67,9 @@ if [ "$CMAKE_VERSION" != "$copyq_VERSION" ]; then
     exit 1
 fi
 
-# One set of packages for every suite, versioned <ver>-<build>~griffo: the ~
+# One set of packages for every suite, versioned <ver>-<build>~gaofn: the ~
 # keeps it below a distro's own build of the same version.
-FULL_VERSION="$copyq_VERSION-${BUILD_VERSION}~griffo"
+FULL_VERSION="$copyq_VERSION-${BUILD_VERSION}~gaofn"
 echo "🚀 Building copyq $FULL_VERSION for $ARCH"
 
 if ! docker build . -t "copyq-$ARCH" \

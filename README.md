@@ -1,12 +1,12 @@
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/dariogriffo/copyq-debian/total)
-![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/dariogriffo/copyq-debian/latest/total)
-![GitHub Release](https://img.shields.io/github/v/release/dariogriffo/copyq-debian)
-![GitHub Release Date](https://img.shields.io/github/release-date/dariogriffo/copyq-debian)
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/gaofengnan/copyq-debian/total)
+![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/gaofengnan/copyq-debian/latest/total)
+![GitHub Release](https://img.shields.io/github/v/release/gaofengnan/copyq-debian)
+![GitHub Release Date](https://img.shields.io/github/release-date/gaofengnan/copyq-debian)
 
 <h1>
    <p align="center">
-     <a href="https://hluk.github.io/CopyQ/"><img src="https://github.com/dariogriffo/copyq-debian/blob/main/copyq-logo.svg" alt="CopyQ Logo" width="128" style="margin-right: 20px"></a>
-     <a href="https://www.debian.org/"><img src="https://github.com/dariogriffo/copyq-debian/blob/main/debian-logo.png" alt="Debian Logo" width="104" style="margin-left: 20px"></a>
+     <a href="https://hluk.github.io/CopyQ/"><img src="https://github.com/gaofengnan/copyq-debian/blob/main/copyq-logo.svg" alt="CopyQ Logo" width="128" style="margin-right: 20px"></a>
+     <a href="https://www.debian.org/"><img src="https://github.com/gaofengnan/copyq-debian/blob/main/debian-logo.png" alt="Debian Logo" width="104" style="margin-left: 20px"></a>
      <br>CopyQ for Debian
    </p>
 </h1>
@@ -16,9 +16,11 @@
 
 # CopyQ for Debian
 
+> Fork of [dariogriffo/copyq-debian](https://github.com/dariogriffo/copyq-debian) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 This repository contains build scripts to produce the _unofficial_ Debian and
 Ubuntu packages (.deb) for [CopyQ](https://github.com/hluk/CopyQ)
-hosted at [deb.griffo.io](https://deb.griffo.io)
+hosted at [deb.gaofn.xyz](https://deb.gaofn.xyz)
 
 CopyQ is a clipboard manager: it keeps a searchable history of everything you
 copy (text, HTML, images), organised in tabs, with notes, tags, pinned items,
@@ -75,19 +77,13 @@ install on Debian. If you're looking for the CopyQ source code, see
 
 ## Install/Update
 
-📖 **Step-by-step install guide:** [Debian](https://deb.griffo.io/install-latest-copyq-in-debian.html) · [Ubuntu](https://deb.griffo.io/install-latest-copyq-in-ubuntu.html)
-
 ### The Debian way
-
-> ⚠️ **apt access requires a yearly subscription**
-> ([deb.griffo.io](https://deb.griffo.io)). To use this tool for free, download
-> the .deb files from the [Releases](https://github.com/dariogriffo/copyq-debian/releases) page
-> and install them manually (see below).
 
 ```sh
 sudo install -d -m 0755 /etc/apt/keyrings
-curl -fsSL https://deb.griffo.io/EA0F721D231FDD3A0A17B9AC7808B4DD62C41256.asc | sudo gpg --dearmor --yes -o /etc/apt/keyrings/deb.griffo.io.gpg
-echo "deb [signed-by=/etc/apt/keyrings/deb.griffo.io.gpg] https://deb.griffo.io/apt $(lsb_release -sc 2>/dev/null) main" | sudo tee /etc/apt/sources.list.d/deb.griffo.io.list
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.gpg -o /etc/apt/keyrings/deb.gaofn.xyz.gpg
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.sources -o /etc/apt/sources.list.d/deb.gaofn.xyz.sources
+# Debian 12 (bookworm): fetch deb.gaofn.xyz-bookworm.sources instead
 sudo apt update
 sudo apt install -y copyq
 ```
@@ -96,7 +92,7 @@ sudo apt install -y copyq
 
 1. Download `copyq` and `copyq-plugins` for your architecture (and
    optionally `copyq-doc`) from the
-   [Releases](https://github.com/dariogriffo/copyq-debian/releases) page.
+   [Releases](https://github.com/gaofengnan/copyq-debian/releases) page.
 2. Install them together with apt, so the dependencies are pulled in.
 
 ```sh
